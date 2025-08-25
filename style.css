@@ -1,0 +1,75 @@
+/* Default Dark Theme */
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  font-family: 'Poppins', sans-serif;
+  color: white;
+  margin: 0;
+  transition: background 0.5s, color 0.5s;
+}
+
+.clock-container {
+  text-align: center;
+  padding: 30px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.1);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  transition: background 0.5s;
+}
+
+#clock {
+  font-size: 3rem;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+#date {
+  font-size: 1.2rem;
+  margin-top: 10px;
+  opacity: 0.8;
+}
+
+.buttons {
+  margin-top: 20px;
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  transition: background 0.3s, transform 0.2s, color 0.3s;
+}
+
+button:hover {
+  background: rgba(255, 255, 255, 0.4);
+  transform: scale(1.05);
+}
+
+/* Light Theme */
+.light-theme {
+  background: linear-gradient(135deg, #fdfbfb, #ebedee);
+  color: #333;
+}
+
+.light-theme .clock-container {
+  background: rgba(0, 0, 0, 0.05);
+}
+
+.light-theme button {
+  background: rgba(0, 0, 0, 0.1);
+  color: #333;
+}
+
+.light-theme button:hover {
+  background: rgba(0, 0, 0, 0.2);
+}
